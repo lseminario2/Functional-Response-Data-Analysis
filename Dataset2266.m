@@ -104,7 +104,7 @@ for k = 1:length(D0)
 
     % Type II
 
-    [Dtemp,~,resnorm] = lsqcurvefit(...
+    [Dtemp,resnorm] = lsqcurvefit(...
         TypeII,D0(k),U,V,lb,ub,options);
 
     if resnorm < bestResnorm_II
@@ -117,7 +117,7 @@ for k = 1:length(D0)
 
     % Type III
 
-    [Dtemp,~,resnorm] = lsqcurvefit(...
+    [Dtemp,resnorm] = lsqcurvefit(...
         TypeIII,D0(k),U,V,lb,ub,options);
 
     if resnorm < bestResnorm_III
